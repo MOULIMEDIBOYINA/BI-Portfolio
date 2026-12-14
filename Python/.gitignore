@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# DuckDB
+*.duckdb
+
+# Logs
+logs/*
+
+# Raw datasets
+data/raw/*.csv
+
+# Processed files
+data/processed/*
+data/rejected/*
