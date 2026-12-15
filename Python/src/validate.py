@@ -56,8 +56,3 @@ def validate_data(df):
     df, rejected_records = validate_negative_settlement(df, rejected_records)
     return df, rejected_records
 
-if __name__ == "__main__":
-    df=pd.read_csv("D:/My projects/BI-Portfolio/Python/data/raw/insurance_policies_claims_2018_2025.csv")
-    df, rejected_records = validate_data(df)
-    print(f"Rejected records: {rejected_records.shape[0]}")
-    print(f"Valid records count: {df.shape[0]}")
